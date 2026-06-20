@@ -1,0 +1,33 @@
+{
+  "newuser": {
+    "name": "Aftab",
+    "email": "mraftab123@gmail.com",
+    "password": "ab0909",
+    "firstName": "Aftab",
+    "lastName": "Shaikh",
+    "company": "AB",
+    "address": "Udgir",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Udgir",
+    "zipcode": "413517",
+    "mobileNumber": "1234567890"
+  },
+
+  "login": {
+    "email": "mraftab123@gmail.com",
+    "password": "ab0909"
+  },
+
+  "product": {
+    "searchItem": "Tshirt"
+  },
+
+  "payment": {
+    "nameOnCard": "Aftab Shaikh",
+    "cardNumber": "4111111111111111",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2028"
+  }
+}
